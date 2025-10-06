@@ -1,0 +1,59 @@
+.active {
+    background-color: blue;
+    border-radius: 15px;
+}
+
+.caja-pal-titulo {
+
+    font-size: 30px;
+
+}
+
+#titulo-de-la-pag {
+    display: flex;
+    background-color: cyan;
+    gap: 20px;
+    justify-content: center;
+    border-radius: 10px
+}
+
+#container-del-active {
+    display: flex;
+    justify-content: center;
+}
+
+
+.titulo {
+    margin: 75px;
+    font-size: 50px;
+    color: crimson;
+    text-align: center;
+}
+
+
+.caja-Fnatic {
+    color: orangered;
+}
+
+.caja-PaperRex {
+    color: magenta;
+}
+
+.caja-SEN {
+    color: darkred;
+}
+
+#flex-regiones {
+    display: flex;
+    background-color: antiquewhite;
+    font-size: 40px;
+    justify-content: center;
+    border-radius: 10px;
+    gap: 20px;
+}
+
+#flex-img {
+    display: flex;
+    text-align: center;
+    margin: 100px;
+}
